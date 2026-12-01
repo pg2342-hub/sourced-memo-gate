@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head>
-<!-- demo-chrome --><meta name="theme-color" content="#f4f2ec"><link rel="icon" href="https://pranavgudise.dev/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="https://pranavgudise.dev/kit/demo.css"><!-- /demo-chrome -->
+<!-- demo-chrome --><meta name="theme-color" content="#ffffff"><link rel="icon" href="https://pranavgudise.dev/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="https://pranavgudise.dev/kit/demo.css"><!-- /demo-chrome -->
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sourced Memo Gate</title>
 <meta name="description" content="A graduation gate for an AI analyst drafting consulting memo sections: with house rules Claude passed 15, 24, 18 of 30 sections by run and never crossed the client wall, but the gate says no-go.">
@@ -8,7 +8,7 @@
 .head h1{margin:40px 0 14px}
 .head .lead{max-width:38em}
 /* verdict: the same 25 cases under the same gate, one square per case */
-.verdict{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;overflow:hidden}
+.verdict{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
 .vhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;padding:18px 24px;border-bottom:1px solid var(--rule)}
 .vhead h2{all:unset;font:400 22px/1.2 var(--serif)}
 .vhead p{margin:0;color:var(--ink-2);font-size:15px}
@@ -42,7 +42,7 @@
 .side pre{font-size:12px;margin:6px 0 0}
 .point{font-size:17px;max-width:40em;margin:0}
 .point b{font-weight:500}
-.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;margin:0 0 16px;background:#fbfaf6}
+.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;margin:0 0 16px;background:#f7f7f5}
 .seg button{min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}
 .seg button span{font-weight:400;opacity:.8}
 .seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
@@ -56,7 +56,7 @@
 .why{font-weight:400;font-size:13px;color:var(--ink-2);margin-top:4px;max-width:240px}
 #cases tr.lit td{background:var(--green-wash)}
 #cases tr{scroll-margin-top:24px}
-.abl{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;overflow:hidden}
+.abl{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
 .arow{grid-template-columns:minmax(0,13em) minmax(0,1fr) 6.5em}
 .arow+.arow{border-top:1px solid var(--rule-soft)}
 .ascore{font:400 15px/1 var(--sans);color:var(--ink-2)}
@@ -64,7 +64,7 @@
 .ascore span{display:block;font-size:13px;margin-top:4px}
 .note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:14px}
 .rule{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.rule div{border:1px solid var(--rule);border-radius:16px;padding:20px 22px;background:#fbfaf6}
+.rule div{border:1px solid var(--rule);border-radius:16px;padding:20px 22px;background:#f7f7f5}
 .rule div:last-child{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .rule h3{margin:0 0 6px;font:400 22px/1.2 var(--serif)}
 .rule p{margin:0 0 10px;font-size:15px;opacity:.85}
@@ -90,7 +90,7 @@
 .strip{grid-template-columns:repeat(30,minmax(0,1fr))}
 .gate.part{background:repeating-linear-gradient(45deg,var(--paper) 0 4px,var(--rule-soft) 4px 8px);color:var(--ink);border:1.5px solid var(--ink)}
 .vscore span{font-variant-numeric:tabular-nums}
-.chartcard{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:20px 22px 6px}
+.chartcard{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:20px 22px 6px}
 .fchart{display:block;width:100%;height:auto;font-variant-numeric:tabular-nums}
 .fchart .grid{stroke:var(--rule-soft);stroke-width:1}
 .fchart .tick{font:400 11px var(--mono);fill:var(--ink-2)}
@@ -109,7 +109,7 @@ details summary{cursor:pointer;color:var(--ink-2)}
 .stmts{padding-left:18px;margin:6px 0 0}.stmts li{margin:4px 0}
 .src{font:400 12px var(--mono);color:var(--ink-2)}
 .stmts code{font-size:12px}
-.lib{list-style:none;padding:0;margin:0;border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;overflow:hidden}
+.lib{list-style:none;padding:0;margin:0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
 .lib li{padding:10px 18px;border-top:1px solid var(--rule-soft);font-size:15px}
 .lib li:first-child{border-top:0}
 .lib li .n{margin-right:10px}
@@ -118,7 +118,7 @@ details summary{cursor:pointer;color:var(--ink-2)}
 @media (max-width:640px){.strip{gap:2px}.cell{border-radius:2px}}
 /* The 30-request table scrolls inside a capped box so the page stays short; the header stays put. */
 .scroll.cap{max-height:min(720px,80vh);overflow:auto;overscroll-behavior:contain}
-.scroll.cap thead th{position:sticky;top:0;z-index:1;background:#fbfaf6}
+.scroll.cap thead th{position:sticky;top:0;z-index:1;background:#f7f7f5}
 </style></head><body>
 <!-- demo-chrome --><header class="demo-top"><a class="demo-brand" href="https://pranavgudise.dev/"><svg class="demo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><g class="n"><path class="f" d="M15.5 8.5 L 13.4 13.4 L 8.5 15.5 L 10.6 10.6 Z"/></g><circle class="p" cx="12" cy="12" r=".7"/></svg><span>Pranav Gudise</span></a><a class="pill" href="https://github.com/pg2342-hub/sourced-memo-gate">Code on GitHub</a></header><!-- /demo-chrome -->
 <main>
